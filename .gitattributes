@@ -1,0 +1,5 @@
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.php text eol=lf
+judger/judge_client text eol=lf

@@ -1,0 +1,8 @@
+#define UOJ_WORK_PATH "/opt/uoj/judger/uoj_judger"
+#define UOJ_JUDGER_BASESYSTEM_UBUNTU2604
+#define UOJ_JUDGER_TOOLCHAIN "/opt/infoj/toolchain"
+#define UOJ_JUDGER_CC UOJ_JUDGER_TOOLCHAIN "/bin/gcc"
+#define UOJ_JUDGER_CXX UOJ_JUDGER_TOOLCHAIN "/bin/g++"
+#define UOJ_JUDGER_PYTHON3 UOJ_JUDGER_TOOLCHAIN "/bin/python3"
+#define UOJ_JUDGER_PYTHON3_VERSION "3.15"
+#define UOJ_JUDGER_FPC_VERSION "3.2.2"

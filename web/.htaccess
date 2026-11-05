@@ -1,0 +1,33 @@
+Options -Indexes
+
+php_value session.save_path /var/lib/php/uoj_sessions
+php_value session.gc_maxlifetime 172800
+php_value session.cookie_lifetime 31536000
+
+php_value post_max_size 1000M
+php_value upload_max_filesize 1000M
+
+php_value session.gc_probability 1
+php_value session.gc_divisor 1000
+
+php_value date.timezone 'Asia/Shanghai'
+
+DirectorySlash Off
+
+DirectoryIndex
+
+RewriteEngine On
+
+RewriteCond %{QUERY_STRING} ^$
+RewriteRule ^(.*)/$ /$1 [L,R=301]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [L]
+
+# 检测是否是 IP 访问
+RewriteCond %{HTTP_HOST} ^119\.27\.163\.117$
+# 检测是否不是 HTTPS 或者域名不是 i.cn
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} !^infoj\.ac\.cn$
+# 跳转到 https://i.cn
+RewriteRule ^(.*)$ https://infoj.ac.cn [R=301,L]
