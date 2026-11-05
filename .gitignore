@@ -1,6 +1,8 @@
 /.env
 /secrets/
 /exports/
+/runtime/
+/update-logs/
 /data/
 __pycache__/
 *.pyc
@@ -9,6 +11,10 @@ __pycache__/
 /web/app/.config.php
 /web/app/storage/
 /web/images/problem_image/
+/web/images/problemdata/
+/web/images/CSP2022/
+/web/images/NOIP2022/
+/web/images/files/
 /judger/.conf.json
 /judger/.database.json
 /judger/.database.conf
