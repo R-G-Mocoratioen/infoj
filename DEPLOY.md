@@ -23,7 +23,7 @@ SQL 和三个数据包导出期间，本地 Web/Judger 暂停写入；当前任�
 例如将整个目录传到新服务器 `/opt/infoj-bundle`，使用本机密钥登录；以下地址替换为实际新服务器：
 
 ```powershell
-scp -r .\cloud-export root@NEW_SERVER:/opt/infoj-bundle
+scp -r .\cloud-export root@119.27.163.117:/opt/infoj-bundle
 ```
 
 OpenSSH `scp` 在终端显示每个文件的百分比、速度和剩余时间。
